@@ -1,0 +1,4 @@
+pydoll-python
+pydantic>=2.7.0
+beautifulsoup4>=4.12.3
+lxml>=5.2.2
